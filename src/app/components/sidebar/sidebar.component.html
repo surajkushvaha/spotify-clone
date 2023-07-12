@@ -1,0 +1,16 @@
+<div class="sidemenu absolute bg-none max-h-screen max-w-2xl z-50 top-5 left-5 " style="width: 360px;">
+  <div>
+    <ul class="menu-container  bg-slate-800 rounded-2xl text-white p-2">
+      <li class="menu flex flex-row text-lg" *ngFor="let menu of menus">
+        <div class="menu-icon p-1"><i class="fa-solid {{menu.icon}}"></i></div>
+        <a class="menu-name p-1" href="{{menu.link}}">{{menu.title}}</a>
+      </li>
+    </ul>
+    <ul class="library  bg-slate-800 rounded-2xl text-white p-2 mt-4" style="height: 740px;">
+      <li class="menu flex flex-row text-lg" >
+        <div class="menu-icon p-1"><i class="fa-solid fa-bookmark"></i></div>
+        <p class="menu-name p-1">Library</p>
+      </li>
+    </ul>
+  </div>
+</div>
